@@ -1,0 +1,6 @@
+{
+  "name": "Adrich Opportunity Micro Credit Union",
+  "description": "Loan and repayment management system for Adrich Opportunity Micro Credit Union, featuring administrator management by Mr. Boakye and customer portal access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

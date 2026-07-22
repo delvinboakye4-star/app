@@ -1,0 +1,22 @@
+{
+  "short_name": "Adrich Credit",
+  "name": "Adrich Opportunity Micro Credit Union",
+  "description": "Offline Micro Credit Loan and Repayment Management Portal",
+  "icons": [
+    {
+      "src": "pwa-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "pwa-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "display": "standalone",
+  "orientation": "any"
+}
